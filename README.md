@@ -10,7 +10,8 @@ I'm a final-year Web Development student at Mid Sweden University. My strongest 
 - **Backend:** C#, .NET, ASP.NET Core, Node.js, Express
 - **Databases:** SQLite, PostgreSQL, MariaDB, MongoDB
 - **Tools/Deploy:** Git, Vercel, Netlify, Render, Vite
-- **Currently learning:** React, Tailwind, Bootstrap,
+- **Design & UX:** Figma, Affinity, Accessibility (WCAG)
+- **Currently learning:** Tailwind, Bootstrap, PHP, WordPress
 
 ## Featured Projects
 
