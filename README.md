@@ -39,6 +39,14 @@ A tool for students to search, filter, and organize courses into a custom schedu
 - **Focus:** Components and services, pagination, and responsive UI with dark and light mode
 - **Links:** [Live Demo](https://academiauni.netlify.app/) | [Source Code](https://github.com/Jwcub/Academia)
 
+### ♿ Färdtjänst – Accessible Booking Service
+
+A booking service for paratransit where users can book single or recurring trips, choose mobility aids, and manage upcoming bookings. Built with WCAG in focus and improved through three rounds of user testing.
+
+- **Tech:** HTML, CSS, JavaScript
+- **Focus:** Accessibility (WCAG): semantic HTML, keyboard navigation, screen reader support with WAI-ARIA, accessible forms, and usability testing
+- **Links:** [Live Demo](https://fardtjanst-wcag.netlify.app/) | [Source Code](https://github.com/Jwcub/WCAG_travelService)
+
 ## Let's Connect!
 
 Got an idea for a thesis project, or want to know more about my work? Feel free to reach out.
